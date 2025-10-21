@@ -1,0 +1,1 @@
+Baixa-se uma imagem e constrói-se uma nova imagem a partir da imagem base. Em seguida, executa-se essa imagem, que se torna um contêiner, para rodar comandos na imagem base.
