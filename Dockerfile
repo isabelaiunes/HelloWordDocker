@@ -1,0 +1,5 @@
+FROM ubuntu:latest
+
+ENV MENSAGEM "HELLO WORLD"
+
+CMD echo ${MENSAGEM}
